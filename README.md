@@ -1,5 +1,7 @@
 # 🛒 Zepto Q-commerce SQL Analysis
 
+> **Personal Project**
+
 **Project Overview**  
 This project simulates a real-world data analyst workflow using Zepto’s Q-commerce inventory dataset. The goal is to explore, clean, and analyze inventory data with SQL and generate actionable business insights.  
 
